@@ -74,8 +74,7 @@ However, W3C recommends quotes in HTML, and demands quotes for stricter document
 ```
 
 ## Good:
-```<a href="https://www.w3schools.com/html/">Visit our HTML tutorial</a>
-```
+<a href="https://www.w3schools.com/html/">Visit our HTML tutorial</a>
+
 ## Bad:
-```<a href=https://www.w3schools.com/html/>Visit our HTML tutorial</a>
-```
+<a href=https://www.w3schools.com/html/>Visit our HTML tutorial</a>
