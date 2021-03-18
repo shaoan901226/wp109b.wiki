@@ -90,8 +90,57 @@ body {
 </body>
 </html>
 ```
-## Selectors
-```
+## Website Layout
+```<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Website Layout</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+  margin: 0;
+}
 
+/* Style the header */
+.header {
+  background-color: #f1f1f1;
+  padding: 20px;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Header</h1>
+</div>
+
+</body>
+</html>
+```
+## Text
+```<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  color: blue;
+}
+
+h1 {
+  color: green;
+}
+</style>
+</head>
+<body>
+
+<h1>This is heading 1</h1>
+<p>This is an ordinary paragraph. Notice that this text is blue. The default text color for a page is defined in the body selector.</p>
+<p>Another paragraph.</p>
+
+</body>
+</html>
+```
 
 
