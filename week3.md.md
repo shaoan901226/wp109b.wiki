@@ -16,6 +16,23 @@ p {
 <p id="para1">Me too!</p>
 <p>And me!</p>
 ```
+## background-repeat
+```<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background-image: url("gradient_bg.png");
+}
+</style>
+</head>
+<body>
+
+<h1>Hello World!</h1>
+<p>Strange background image...</p>
+
+</body>
+</html>
 
 ## Grouping Selector
 ```<!DOCTYPE html>
@@ -73,7 +90,24 @@ body {
 </body>
 </html>
 ```
+## background-repeat
+```<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background-image: url("gradient_bg.png");
+}
+</style>
+</head>
+<body>
 
+<h1>Hello World!</h1>
+<p>Strange background image...</p>
+
+</body>
+</html>
+```
 
 
 
