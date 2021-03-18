@@ -15,6 +15,7 @@ p {
 <p>Every paragraph will be affected by the style.</p>
 <p id="para1">Me too!</p>
 <p>And me!</p>
+```
 
 ## Grouping Selector
 ```<!DOCTYPE html>
