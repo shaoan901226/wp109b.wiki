@@ -1,6 +1,6 @@
 # JS
 
-##JavaScript Can Change HTML Content
+## JavaScript Can Change HTML Content
 ```<!DOCTYPE html>
 <html>
 <body>
