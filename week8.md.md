@@ -1,2 +1,10 @@
-# 第八周 JV
-##
+# 第八周 JS
+## If
+```Var score =59
+if(score>=60)
+console.log("及格");
+else
+console.log("不及格")
+終端輸入:
+deno run if.js
+```
