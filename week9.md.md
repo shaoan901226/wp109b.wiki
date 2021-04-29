@@ -1,6 +1,6 @@
-#第九週 JS
+# 第九週 JS
 
-##array2
+## array2
 ```var a=
 [
     [1,6,2],
@@ -16,6 +16,8 @@ for (vari=0;i<a.length;i++)
  }
 console.log(line);
 }
+```
+## funtion
 ```//第一種寫法,直接宣告函數
 funtion SubtleCrypto(a.b)
 {
