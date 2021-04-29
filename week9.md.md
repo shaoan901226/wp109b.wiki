@@ -41,6 +41,19 @@ console.log("add(3,5=",add(3,5),"sub(7,2)=",sub(7,2));
 var m =max(9,5);
 console.log("max(9,5)="+m);
 ```
+## modify
+```funtion modify(num,array)
+{
+    num = num +1;
+    array[0]=array[0]+1;
+}
+
+var n=3,a=[3,2,1];
+
+modify(n,a);
+
+console.log("n=",n,"a=",a);
+```
 
 
 
