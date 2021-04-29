@@ -68,7 +68,23 @@ funtion f5(f,a)
 console.log("(8,5)"=+sub(8,5));
 console.log("f5(sub,8)"=+sub(sub,8));
 ```
-## 
+## df
+```funtion departFocus(f,x)
+{
+    var dx = 0.001;
+    var dy = f(x+dx)-f(x);
+    return dy/dx
+}
+
+funtion square(x)
+{
+    return x*x;
+}
+
+console.log('df(x^2,2)='+df(square,2));
+console.log('df(x^2,2)='+df(function(x){return x*x;},
+console.log('df(sin(x/4),pi/4)='+df(Math.sin,3.14159/4);
+```
 
 
 
