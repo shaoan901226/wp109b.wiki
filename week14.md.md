@@ -44,7 +44,9 @@
 </html>
 ```
 ## Grid Columns&ROW&GAP
+## Columns
 ```
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -88,6 +90,7 @@
 </body>
 </html>
 ```
+## ROW
 ```
 <!DOCTYPE html>
 <html>
@@ -132,6 +135,7 @@
 </body>
 </html>
 ```
+## GAP
 ```
 <!DOCTYPE html>
 <html>
