@@ -237,8 +237,9 @@
 ```
 
 ## SASS
+## What is Sass?
 ```
-What is Sass?
+
 Sass stands for Syntactically Awesome Stylesheet
 Sass is an extension to CSS
 Sass is a CSS pre-processor
