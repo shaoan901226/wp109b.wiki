@@ -1,4 +1,4 @@
-#第十週 JS 
+# 第十週 JS 
 ## dlook
 ```
 var e2c ={dog:'狗',cat:'貓',a:'一隻',chase:'追',}
