@@ -1,6 +1,6 @@
 # 留言板、超連結、背景顏色、網頁圖片
 
-* 參考資料來自:[https://ithelp.ithome.com.tw/articles/10236775](https://ithelp.ithome.com.tw/articles/10236775)/n
+* 參考資料來自:[https://ithelp.ithome.com.tw/articles/10236775](https://ithelp.ithome.com.tw/articles/10236775)\n
 以及王澤瑋同學:[https://github.com/nakirifumiya/wp109b/blob/main/hw/hwfinal/site.html](https://github.com/nakirifumiya/wp109b/blob/main/hw/hwfinal/site.html)
 
 ---
